@@ -9,11 +9,13 @@ Reproductor de listas y addons para Android TV, Fire TV y celular. No trae canal
 | **Android TV · Google TV · Fire TV** | <https://github.com/18deken/luma-apk/releases/latest/download/luma-rust-tv.apk> |
 | **Celular y tablet** | <https://github.com/18deken/luma-apk/releases/latest/download/luma-rust-movil.apk> |
 
-**En la TV:** instala *Downloader*, dale permiso de instalar apps desconocidas y escribe:
+**En la TV:** abre la app *Downloader*, dale permiso de instalar apps desconocidas y escribe este código:
 
 ```
-github.com/18deken/luma-apk/releases/latest/download/luma-rust-tv.apk
+8815697
 ```
+
+Lleva siempre a la última versión. También sirve la dirección corta [aftv.news/8815697](https://aftv.news/8815697).
 
 **En el celular:** abre el enlace, descarga e instala (acepta «instalar de esta fuente»).
 ¿Celular viejo de 32 bits? Usa el archivo `armeabi-v7a` de la [última versión](https://github.com/18deken/luma-apk/releases/latest).
